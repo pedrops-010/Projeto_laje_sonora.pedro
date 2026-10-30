@@ -89,6 +89,7 @@ h1, h2, h3 {
     flex-direction: column;
     justify-content: space-between;
     gap: 32px;
+    align-items: flex-start;
 }
 .cartaz-lateral p{
     font-size: 22px;
@@ -102,6 +103,10 @@ h1, h2, h3 {
     text-decoration: none;
     padding: 16px 28px 16px;
     border: none;
-    font: 17px;
+    font: var(--fonte-texto);
+    font-size: 17px;
     cursor: pointer;
+}
+.botao:hover{
+    background-color: var(--caixa-dagua);
 }
